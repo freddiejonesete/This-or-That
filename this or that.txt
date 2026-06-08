@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>This Or That | Educational Card Game</title>
+
+<style>
+:root{
+    --primary:#083B8A;
+    --secondary:#2E8B2E;
+    --accent:#F4C300;
+    --bg:#ffffff;
+    --text:#222;
+    --card:#f5f5f5;
+}
+
+.dark{
+    --bg:#121212;
+    --text:#ffffff;
+    --card:#1e1e1e;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    scroll-behavior:smooth;
+}
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:var(--primary);
+    padding:15px;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.toggle{
+    position:absolute;
+    right:20px;
+    top:15px;
+    cursor:pointer;
+    color:white;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    text-align:center;
+    background:linear-gradient(
+        rgba(8,59,138,.9),
+        rgba(46,139,46,.8)
+    );
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:800px;
+    margin:auto;
+    font-size:1.2rem;
+}
+
+.btn{
+    display:inline-block;
+    margin:20px 10px;
+    padding:12px 25px;
+    border-radius:30px;
+    background:var(--accent);
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:var(--primary);
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:var(--card);
+    padding:25px;
+    border-radius:15px;
+}
+
+.timeline{
+    border-left:4px solid var(--primary);
+    padding-left:30px;
+}
+
+.timeline div{
+    margin-bottom:25px;
+}
+
+.team{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+}
+
+.member{
+    background:var(--card);
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+}
+
+footer{
+    background:var(--primary);
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+input,textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+button{
+    padding:12px 20px;
+    background:var(--secondary);
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.5rem;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#play">How To Play</a></li>
+<li><a href="#impact">Impact</a></li>
+<li><a href="#journey">Journey</a></li>
+<li><a href="#team">Team</a></li>
+<li><a href="#gallery">Gallery</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+<span class="toggle" onclick="toggleDark()">
+🌙 Mode
+</span>
+</nav>
+
+<section class="hero">
+
+<h1>THIS OR THAT</h1>
+
+<p>
+Where Learning Becomes an Adventure.
+An educational card game designed to make learning fun,
+interactive and memorable.
+</p>
+
+<div>
+<a href="#about" class="btn">Explore The Game</a>
+<a href="#journey" class="btn">Our FBM Journey</a>
+</div>
+
+</section>
+
+<section id="about">
+
+<h2>About The Game</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Educational</h3>
+<p>Develops knowledge across history, geography, transport and culture.</p>
+</div>
+
+<div class="card">
+<h3>Critical Thinking</h3>
+<p>Players compare two options and use reasoning to decide.</p>
+</div>
+
+<div class="card">
+<h3>Fun Learning</h3>
+<p>Transforms education into an engaging challenge.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="play">
+
+<h2>How To Play</h2>
+
+<div class="cards">
+
+<div class="card">1. Draw a card</div>
+<div class="card">2. Compare the choices</div>
+<div class="card">3. Make your decision</div>
+<div class="card">4. Reveal the answer</div>
+<div class="card">5. Learn something new</div>
+
+</div>
+
+</section>
+
+<section id="impact">
+
+<h2>Educational Impact</h2>
+
+<div class="cards">
+
+<div class="card">📚 History</div>
+<div class="card">🌍 Geography</div>
+<div class="card">🚂 Transport</div>
+<div class="card">🏰 Landmarks</div>
+<div class="card">🎭 Culture</div>
+<div class="card">🧠 General Knowledge</div>
+
+</div>
+
+</section>
+
+<section id="journey">
+
+<h2>Our FBM Journey</h2>
+
+<div class="timeline">
+
+<div><strong>Idea Generation</strong></div>
+<div><strong>Market Research</strong></div>
+<div><strong>Game Development</strong></div>
+<div><strong>Logo Design</strong></div>
+<div><strong>Prototype Testing</strong></div>
+<div><strong>Feedback Collection</strong></div>
+<div><strong>Product Improvements</strong></div>
+<div><strong>FBM Competition</strong></div>
+<div><strong>Final Presentation</strong></div>
+
+</div>
+
+</section>
+
+<section id="team">
+
+<h2>Meet The Team</h2>
+
+<div class="team">
+
+<div class="member">
+<h3>Freddie</h3>
+<p>Managing Director</p>
+</div>
+
+<div class="member">
+<h3>Frankie</h3>
+<p>Marketing Manager</p>
+</div>
+
+<div class="member">
+<h3>Esme</h3>
+<p>Product Development</p>
+</div>
+
+<div class="member">
+<h3>Logan</h3>
+<p>Finance Manager</p>
+</div>
+
+<div class="member">
+<h3>Lola</h3>
+<p>Research Lead</p>
+</div>
+
+<div class="member">
+<h3>Mirabelle</h3>
+<p>Branding Lead</p>
+</div>
+
+<div class="member">
+<h3>Tilly</h3>
+<p>Communications</p>
+</div>
+
+<div class="member">
+<h3>Reyna</h3>
+<p>Customer Experience</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="https://via.placeholder.com/400x300" alt="">
+<img src="https://via.placeholder.com/400x300" alt="">
+<img src="https://via.placeholder.com/400x300" alt="">
+<img src="https://via.placeholder.com/400x300" alt="">
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<p><strong>School:</strong> Tanfield School</p>
+
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea rows="5" placeholder="Message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+
+<h3>THIS OR THAT</h3>
+<p>Future Business Magnates | Tanfield School</p>
+
+</footer>
+
+<script>
+function toggleDark(){
+document.body.classList.toggle('dark');
+}
+</script>
+
+</body>
+</html>
